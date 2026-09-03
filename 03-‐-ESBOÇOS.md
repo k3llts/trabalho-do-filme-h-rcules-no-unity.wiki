@@ -1,14 +1,20 @@
 # Tela de Menu
 
-Ao iniciar o jogo, será exibido um menu de inicio, nele será mostrado:
-
-* um botão de iniciar, que vai iniciar o jogo;
-* um botão de configurações, nele haverá a possibilidade de mexer no volume da musica e no nível de iluminação do jogo;
-* um botão de créditos, nele será exibido os nomes dos indivíduos que participaram no projeto.
+Ao iniciar o jogo, será exibido um menu de inicio:
 
 Protótipo da tela:
 
 <img width="617" height="347" alt="image" src="https://github.com/user-attachments/assets/a6109cd6-e6d1-43ee-9ec5-97a7c9fdfa7f" />
+
+A tela de menu inicial será a primeira tela apresentada ao jogador ao iniciar o jogo. Nela, serão disponibilizadas as principais opções para iniciar e configurar a experiência.
+
+O menu contará com três opções principais:
+
+* Iniciar: inicia a partida e leva o jogador para a cena jogável;
+* Configurações: permite alterar o volume da música e o nível de iluminação do jogo;
+* Créditos: exibe os nomes dos integrantes responsáveis pelo desenvolvimento do projeto.
+
+O menu terá como objetivo permitir que o jogador escolha como deseja iniciar sua experiência no jogo.
 
 # Tela de configurações
 
@@ -18,6 +24,15 @@ Protótipo da tela:
 
 <img width="617" height="347" alt="image" src="https://github.com/user-attachments/assets/ebad9acc-f9fb-412d-8f39-02ef022ebd46" />
 
+A tela de configurações permitirá que o jogador personalize alguns aspectos do jogo.
+
+Nessa tela, será possível alterar:
+
+* Volume da música: permite aumentar ou diminuir o volume das músicas e sons do jogo;
+* Nível de iluminação: permite alterar a intensidade da iluminação presente na cena.
+
+Após realizar as alterações, o jogador poderá retornar ao menu inicial ou à cena em que estava.
+
 # telas de vitória e derrota
 
 depois que o jogador perder ou ganhar, uma tela de acordo com o resultado será exibida.
@@ -26,16 +41,36 @@ Protótipos das telas:
 
 <img width="616" height="346" alt="image" src="https://github.com/user-attachments/assets/a774df85-1ddd-4049-ae6d-d6d4690a8e7f" />
 
+A tela de vitória será exibida quando o jogador conseguir derrotar Hades durante a batalha final.
+
+Nessa tela, será apresentada uma mensagem indicando que Hércules conseguiu concluir sua jornada e derrotar o vilão.
+
+Após a tela de vitória, o jogador será direcionado para a tela de créditos, onde serão apresentados os nomes dos responsáveis pelo projeto.
+
+Depois da exibição dos créditos, o jogador poderá retornar ao menu inicial para iniciar uma nova partida.
+
 ***
 <img width="620" height="347" alt="image" src="https://github.com/user-attachments/assets/f762035c-1419-4c72-9783-d1fd89ed7cb3" />
+
+A tela de derrota será exibida quando o jogador perder todas as suas vidas durante a cena jogável.
+
+Nessa tela, será apresentada uma mensagem informando que Hércules foi derrotado.
+
+Após a tela de derrota, o jogador será direcionado para a tela de créditos. Depois da exibição dos créditos, será possível retornar ao menu inicial e iniciar uma nova partida.
 
 # Tela de Créditos
 
 existem algumas maneiras de exibir essa tela:
 
-* no próprio menu inicial, clicando no menu de créditos;
-* ao perder durante o jogo, a tela de créditos é exibida após a tela de derrota;
-* ao ganhar no final do jogo, a tela de créditos é exibida após a tela de vitória;
+A tela de créditos apresentará os nomes dos integrantes responsáveis pelo desenvolvimento do projeto e outras informações relacionadas à produção do jogo.
+
+Essa tela poderá ser acessada de três maneiras:
+
+* diretamente pelo menu inicial;
+* após o jogador perder todas as suas vidas;
+* após o jogador derrotar Hades e concluir a partida.
+
+Ao final dos créditos, será disponibilizada uma opção para retornar ao menu inicial.
 
 Protótipo da tela:
 
