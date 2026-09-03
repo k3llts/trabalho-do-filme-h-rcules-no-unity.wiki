@@ -14,8 +14,6 @@ O filme "Hércules" da Disney é conhecido por sua combinação única de mitolo
 
 # Contexto do momento adaptado
 
-## História e Contextualização
-
 Você será Hércules. Quando ainda era bebê, Hércules foi sequestrado do mundo dos deuses e acabou sendo condenado a viver entre os mortais. Ele foi criado por seus pais adotivos e, ao chegar a uma certa idade, descobre que eles não são seus pais biológicos. É então que Hércules descobre ser filho de Zeus e Hera.
 
 O principal vilão da história é Hades, que deseja dominar o Monte Olimpo e tomar o lugar de Zeus, pai de Hércules.
