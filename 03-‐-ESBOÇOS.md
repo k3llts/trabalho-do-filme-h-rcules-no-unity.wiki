@@ -41,7 +41,15 @@ Protótipo da tela:
 
 <img width="617" height="345" alt="image" src="https://github.com/user-attachments/assets/b267d7bb-25b4-4920-93a5-85d5970102b6" />
 
-
-
-
 # Cena jogável
+
+A cena jogável será o principal momento de interação do jogador com o jogo. Nela, o jogador controlará Hércules e deverá percorrer o cenário enquanto enfrenta diversas criaturas inimigas.
+
+Durante a fase, Hércules poderá se movimentar utilizando as teclas WASD e pular utilizando a tecla ESPAÇO. Para enfrentar os inimigos, o jogador poderá utilizar a espada através do botão esquerdo do mouse. Também será possível defender os ataques utilizando a tecla F.
+
+Ao derrotar os inimigos, o jogador receberá experiência, permitindo que Hércules evolua seus atributos, como força, velocidade e vida. Após derrotar uma quantidade determinada de inimigos e alcançar o nível necessário, Hades será invocado em um ponto específico do cenário.
+
+A luta contra Hades será o confronto final da fase. Caso o jogador consiga derrotá-lo, será exibida a tela de vitória e, posteriormente, a tela de créditos. Caso o jogador perca todas as suas vidas, será exibida a tela de derrota, seguida pela tela de créditos.
+
+Após a exibição dos créditos, o jogador poderá retornar ao menu inicial e iniciar uma nova partida.
+
