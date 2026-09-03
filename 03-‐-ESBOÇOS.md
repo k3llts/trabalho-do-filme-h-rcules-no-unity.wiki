@@ -53,3 +53,8 @@ A luta contra Hades será o confronto final da fase. Caso o jogador consiga derr
 
 Após a exibição dos créditos, o jogador poderá retornar ao menu inicial e iniciar uma nova partida.
 
+Protótipo da tela:
+
+<img width="564" height="554" alt="image" src="https://github.com/user-attachments/assets/72612025-d8a9-4aac-a2c0-7d06f5b48e1b" />
+
+***
