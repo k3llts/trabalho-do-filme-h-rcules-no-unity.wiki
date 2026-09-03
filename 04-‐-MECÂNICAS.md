@@ -6,7 +6,7 @@ Uma das mecânicas mais básicas dos jogos, o jogador poderá se mover livrement
 
 ## Combate com espada
 
-O jogador terá a possibilidade de enfrentar os inimigos durante o jogo, e para isso, ele utilizara da espada que Hércules empunhou durante a trama do filme "Hércules". O botão que ativara essa função de combate, será o botão esquerdo do mouse.
+O jogador terá a possibilidade de enfrentar os inimigos durante o jogo, e para isso, ele utilizara da espada que Hércules empunhou durante a trama do filme "Hércules". O botão que ativara essa função de ataque, será o botão esquerdo do mouse.
 
 ## Sistema de vidas
 
