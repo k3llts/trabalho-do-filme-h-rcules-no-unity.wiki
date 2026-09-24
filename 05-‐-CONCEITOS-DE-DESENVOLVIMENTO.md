@@ -12,23 +12,33 @@ O jogo utiliza teclado e mouse para permitir a interação com o jogador.
 
 ***
 Comando para o pulo:
+
 <img width="410" height="312" alt="image" src="https://github.com/user-attachments/assets/5de7fbdf-7195-4b88-a937-a04359e253ea" />
 
 ***
 Comando para abrir o menu com a tecla **M**:
+
 <img width="481" height="296" alt="image" src="https://github.com/user-attachments/assets/bd00a940-7c27-4907-8d80-7eaf79d52c42" />
 
 ***
-Comando para coletar poder com a tecla **F**
+Comando para coletar poder com a tecla **F**:
+
 <img width="574" height="283" alt="image" src="https://github.com/user-attachments/assets/75b36892-2a25-4fb5-afee-e4332c2f2ee6" />
 
 ***
 Comandos para executar ataque junto da animação:
+
 <img width="425" height="71" alt="image" src="https://github.com/user-attachments/assets/baf7ea68-c302-4f52-9285-2ffa45861ca9" />
+
+***
 
 <img width="274" height="136" alt="image" src="https://github.com/user-attachments/assets/a636b38e-0c24-4562-96f7-b175316f3547" />
 
+***
+
 <img width="439" height="308" alt="image" src="https://github.com/user-attachments/assets/b9febb90-2f64-41d2-a79d-047894328294" />
+
+***
 
 <img width="255" height="82" alt="image" src="https://github.com/user-attachments/assets/c897083f-1e3d-4a77-bbd4-0d58d2bac313" />
 
