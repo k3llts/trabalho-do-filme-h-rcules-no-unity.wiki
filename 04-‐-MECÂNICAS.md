@@ -139,20 +139,7 @@ o cursor volta a ficar preso ao centro.
 
 ## **Fluxo de vitória e derrota**
 ### **Derrota**
-Vida chega a 0
-↓
-Animação de morte
-↓
-Tela de derrota
-↓
-Créditos
-↓
-Menu inicial
+Vida chega a 0 => Animação de morte => Tela de derrota => Créditos => Menu inicial
 Vitória
-Confronto final concluído
-↓
-Tela de vitória
-↓
-Créditos
-↓
-Menu inicial
+
+Confronto final concluído => Tela de vitória => Créditos => Menu inicial
