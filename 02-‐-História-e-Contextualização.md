@@ -1,24 +1,40 @@
-#  Resumo da história
+# **Resumo da história**
 
-"Hércules" é um filme de animação da Disney lançado em 1997 que conta a história de Hércules, um semideus que busca se tornar um verdadeiro herói e voltar a viver com os deuses no Monte Olimpo. Aqui está um resumo do filme:
+Hércules é um semideus, filho de Zeus e Hera. Ainda bebê, ele é sequestrado por ordem de Hades, que deseja impedir que Hércules se torne uma ameaça aos seus planos de dominar o Olimpo.
 
-O filme começa com os deuses do Olimpo celebrando o nascimento de Hércules, filho de Zeus e Hera. No entanto, Hades, o deus do submundo, tem um plano para se livrar de Hércules e conquistar o Olimpo. Hades envia duas criaturas, Pânico e Dor, para sequestrar o bebê Hércules e dar-lhe uma poção para torná-lo mortal. No entanto, Hércules não bebe toda a poção, mantendo assim sua força divina.
+Pânico e Dor tentam tornar Hércules mortal por meio de uma poção. Entretanto, Hércules não bebe todo o conteúdo e mantém sua força divina.
 
-Hércules cresce como um estranho entre os humanos, mas com a ajuda de Philoctetes (Fil), um sátiro treinador de heróis, ele começa a descobrir sua verdadeira identidade e busca se tornar um herói para provar seu valor. No processo, ele se apaixona por Megara, uma mulher com um passado misterioso.
+Após crescer entre os mortais, Hércules descobre sua verdadeira origem e busca compreender seu lugar entre os deuses. Com a ajuda de Phil, ele inicia seu treinamento e começa a enfrentar diferentes desafios.
 
-Hades continua a tramar contra Hércules, enviando várias ameaças, incluindo o temível monstro Cérbero e os Titãs. No entanto, Hércules enfrenta esses desafios com a ajuda de seus amigos e sua força sobre-humana.
+Ao longo da história, Hades continua tentando impedir o crescimento de Hércules e utiliza diferentes criaturas e ameaças para derrotá-lo.
 
-A história culmina em uma batalha épica entre Hércules e Hades, onde o verdadeiro heroísmo de Hércules é testado. Com determinação e amor, Hércules derrota Hades e ganha seu lugar no Olimpo como um verdadeiro herói.
+O confronto final ocorre quando Hércules enfrenta Hades para impedir que ele domine o Olimpo.
 
-O filme "Hércules" da Disney é conhecido por sua combinação única de mitologia grega, comédia e música cativante, incluindo a famosa canção "Go the Distance." Ele oferece uma interpretação única da história clássica do herói grego Hércules, com muita diversão e aventura ao longo do caminho.
+## **Contextualização do jogo**
 
-# Contexto do momento adaptado
+O jogo utiliza esse contexto como base para apresentar uma versão adaptada da jornada de Hércules.
 
-Você será Hércules. Quando ainda era bebê, Hércules foi sequestrado do mundo dos deuses e acabou sendo condenado a viver entre os mortais. Ele foi criado por seus pais adotivos e, ao chegar a uma certa idade, descobre que eles não são seus pais biológicos. É então que Hércules descobre ser filho de Zeus e Hera.
+O jogador assume o controle do personagem após ele já ter descoberto sua origem divina.
 
-O principal vilão da história é Hades, que deseja dominar o Monte Olimpo e tomar o lugar de Zeus, pai de Hércules.
+Durante a fase, Hércules precisa avançar pelo cenário enquanto enfrenta criaturas enviadas por Hades.
 
-Como Hércules, o jogador terá o dever de desenvolver cada vez mais seus poderes de deus e impedir que Hades mate Zeus. Durante essa jornada, Hércules enfrentará diversas criaturas malignas enquanto avança em direção ao Monte Olimpo.
+A progressão da partida é baseada em combate e sobrevivência.
 
-O objetivo do jogador será evoluir Hércules ao longo da jornada, derrotar as criaturas que surgirem pelo caminho e, finalmente, chegar ao Monte Olimpo para enfrentar Hades e impedir que ele tome o lugar de Zeus.
+O jogador deverá:
 
+1. explorar o cenário;
+2. localizar e enfrentar os inimigos;
+3. evitar sofrer dano;
+4. utilizar sua espada para atacar;
+5. encontrar o poder especial;
+6. avançar até o confronto final.
+
+## **Objetivo do jogador**
+
+O objetivo principal é concluir a jornada e chegar ao confronto final.
+
+O jogador deverá administrar sua vida e utilizar corretamente seus ataques para derrotar os inimigos.
+
+Caso a vida chegue a zero, o jogador será derrotado e deverá retornar ao fluxo de derrota, créditos e menu inicial.
+
+Caso consiga completar a jornada, será exibida a conclusão da partida e posteriormente os créditos.
